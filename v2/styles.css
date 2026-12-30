@@ -1,25 +1,25 @@
 /* ==========================================================================
    A Chau — San Diego Vietnamese Deli (Est. 1986)
    Original Editorial Heritage Layout
-   Palette: Rice Paper (#F7F5F0), Deep Forest Jade (#163029),
-            Lacquer Crimson (#B93226), Aged Brass (#C4923B)
+   Palette: Warm Ivory (#FAF5EE), Deep Cream (#F3EAE0),
+            Deep Roasted Brown (#42210B), Burnt Orange (#FF5E00)
    ========================================================================== */
 
 :root {
-  --bg-paper: #F7F5F0;
-  --bg-linen: #EDE8DF;
+  --bg-paper: #FAF5EE;
+  --bg-linen: #F3EAE0;
   --bg-white: #FFFFFF;
   --bg-photo: #FAF5EE;
-  --jade-dark: #163029;
-  --jade-mid: #23473D;
-  --ink: #1F2421;
-  --ink-mid: #3E4A45;
-  --ink-muted: #616E68;
-  --crimson: #B93226;
-  --crimson-hover: #96261C;
-  --brass: #C4923B;
-  --border-subtle: rgba(22, 48, 41, 0.14);
-  --border-strong: rgba(22, 48, 41, 0.3);
+  --jade-dark: #42210B;
+  --jade-mid: #633A1E;
+  --ink: #42210B;
+  --ink-mid: #633A1E;
+  --ink-muted: #7C5C43;
+  --crimson: #FF5E00;
+  --crimson-hover: #E05200;
+  --brass: #D9822B;
+  --border-subtle: rgba(66, 33, 11, 0.16);
+  --border-strong: rgba(66, 33, 11, 0.34);
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
@@ -78,7 +78,7 @@ a {
 
 .utility-bar {
   background: var(--jade-dark);
-  color: rgba(247, 245, 240, 0.88);
+  color: rgba(250, 245, 238, 0.88);
   font-size: 0.72rem;
   font-weight: 500;
   letter-spacing: 0.08em;
@@ -103,7 +103,7 @@ a {
 }
 
 .utility-highlight {
-  color: #F0D296;
+  color: #F4C17A;
   font-weight: 600;
 }
 
@@ -115,7 +115,7 @@ a {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(247, 245, 240, 0.94);
+  background: rgba(250, 245, 238, 0.94);
   backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border-subtle);
 }
@@ -258,7 +258,7 @@ a {
 
 .btn-primary {
   background: var(--jade-dark);
-  color: #F7F5F0;
+  color: #FAF5EE;
   border: 1px solid var(--jade-dark);
 }
 
@@ -276,7 +276,7 @@ a {
 
 .btn-secondary:hover {
   border-color: var(--jade-dark);
-  background: rgba(22, 48, 41, 0.05);
+  background: rgba(66, 33, 11, 0.05);
 }
 
 /* ==========================================================================
@@ -291,7 +291,7 @@ a {
 
 .hero-slider {
   padding: 3.5rem 0 2.75rem;
-  background: linear-gradient(180deg, var(--bg-paper) 0%, #F1EDE5 100%);
+  background: linear-gradient(180deg, var(--bg-paper) 0%, #F3EAE0 100%);
 }
 
 .slide {
@@ -369,7 +369,7 @@ a {
   align-items: center;
   justify-content: center;
   aspect-ratio: 4 / 3;
-  box-shadow: 0 18px 44px rgba(22, 48, 41, 0.08);
+  box-shadow: 0 18px 44px rgba(66, 33, 11, 0.08);
 }
 
 .slide-visual-link {
@@ -447,7 +447,7 @@ a {
 
 .quick-info-strip {
   background: var(--jade-dark);
-  color: #F7F5F0;
+  color: #FAF5EE;
 }
 
 .quick-info-grid {
@@ -469,11 +469,11 @@ a {
 }
 
 .quick-info-item + .quick-info-item {
-  border-left: 1px solid rgba(247, 245, 240, 0.14);
+  border-left: 1px solid rgba(250, 245, 238, 0.14);
 }
 
 .quick-info-accent {
-  color: #F0D296;
+  color: #F4C17A;
   font-weight: 700;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -538,8 +538,8 @@ a {
 
 .feature-tile:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 32px rgba(22, 48, 41, 0.09);
-  border-color: rgba(22, 48, 41, 0.25);
+  box-shadow: 0 16px 32px rgba(66, 33, 11, 0.09);
+  border-color: rgba(66, 33, 11, 0.25);
 }
 
 .feature-tile-media {
@@ -690,7 +690,7 @@ a {
 .yelp-score-badge:hover {
   background: var(--jade-dark);
   border-color: var(--jade-dark);
-  color: #F7F5F0;
+  color: #FAF5EE;
 }
 
 .yelp-stars {
@@ -700,7 +700,7 @@ a {
 }
 
 .yelp-score-badge:hover .yelp-stars {
-  color: #F0D296;
+  color: #F4C17A;
 }
 
 .yelp-score-text {
@@ -731,7 +731,7 @@ a {
 .review-tag.highlight {
   background: var(--jade-dark);
   border-color: var(--jade-dark);
-  color: #F7F5F0;
+  color: #FAF5EE;
 }
 
 .reviews-grid {
@@ -754,7 +754,7 @@ a {
 
 .review-card:hover {
   transform: translateY(-2px);
-  box-shadow: 0 12px 26px rgba(22, 48, 41, 0.07);
+  box-shadow: 0 12px 26px rgba(66, 33, 11, 0.07);
 }
 
 .review-card-top {
@@ -804,7 +804,7 @@ a {
 .regulars-tip {
   margin-top: 1.75rem;
   background: var(--jade-dark);
-  color: #F7F5F0;
+  color: #FAF5EE;
   border-radius: var(--radius-md);
   border-left: 4px solid var(--brass);
   padding: 1.35rem 1.75rem;
@@ -822,7 +822,7 @@ a {
 }
 
 .regulars-tip-text strong {
-  color: #F0D296;
+  color: #F4C17A;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   font-size: 0.78rem;
@@ -830,9 +830,9 @@ a {
 }
 
 .regulars-tip-link {
-  border: 1px solid rgba(247, 245, 240, 0.55);
+  border: 1px solid rgba(250, 245, 238, 0.55);
   border-radius: var(--radius-sm);
-  color: #F7F5F0;
+  color: #FAF5EE;
   font-size: 0.74rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -887,7 +887,7 @@ a {
 .menu-tab.active {
   background: var(--jade-dark);
   border-color: var(--jade-dark);
-  color: #F7F5F0;
+  color: #FAF5EE;
 }
 
 .menu-grid {
@@ -898,7 +898,7 @@ a {
 
 .menu-item {
   padding: 1.15rem 0;
-  border-bottom: 1px dashed rgba(22, 48, 41, 0.22);
+  border-bottom: 1px dashed rgba(66, 33, 11, 0.22);
   display: flex;
   flex-direction: column;
   gap: 0.3rem;
@@ -936,7 +936,7 @@ a {
 
 .menu-badge.subtle {
   background: var(--jade-mid);
-  color: #F7F5F0;
+  color: #FAF5EE;
 }
 
 .menu-item-vn {
@@ -978,7 +978,7 @@ a {
 
 .site-footer {
   background: var(--jade-dark);
-  color: rgba(247, 245, 240, 0.92);
+  color: rgba(250, 245, 238, 0.92);
   padding: 4rem 0 2.25rem;
   border-top: 3px solid var(--brass);
   margin-top: auto;
@@ -1004,7 +1004,7 @@ a {
 .footer-brand-desc {
   font-size: 0.88rem;
   line-height: 1.7;
-  color: rgba(247, 245, 240, 0.78);
+  color: rgba(250, 245, 238, 0.78);
   max-width: 340px;
   margin-bottom: 1.35rem;
 }
@@ -1018,8 +1018,8 @@ a {
 .social-icon-link {
   padding: 0.42rem 0.85rem;
   border-radius: var(--radius-sm);
-  border: 1px solid rgba(247, 245, 240, 0.3);
-  color: #F7F5F0;
+  border: 1px solid rgba(250, 245, 238, 0.3);
+  color: #FAF5EE;
   font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -1038,13 +1038,13 @@ a {
   font-weight: 600;
   font-size: 1.05rem;
   margin-bottom: 1rem;
-  color: #F0D296;
+  color: #F4C17A;
 }
 
 .footer-info p {
   font-size: 0.88rem;
   line-height: 1.7;
-  color: rgba(247, 245, 240, 0.86);
+  color: rgba(250, 245, 238, 0.86);
   margin-bottom: 0.85rem;
 }
 
@@ -1054,7 +1054,7 @@ a {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
-  color: rgba(247, 245, 240, 0.56);
+  color: rgba(250, 245, 238, 0.56);
   margin-bottom: 0.15rem;
 }
 
@@ -1072,9 +1072,9 @@ a {
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
-  border: 1px solid #F0D296;
+  border: 1px solid #F4C17A;
   border-radius: var(--radius-sm);
-  color: #F0D296;
+  color: #F4C17A;
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -1084,21 +1084,21 @@ a {
 }
 
 .footer-btn:hover {
-  background: #F0D296;
+  background: #F4C17A;
   color: var(--jade-dark);
 }
 
 .footer-bottom {
   margin-top: 3rem;
   padding-top: 1.5rem;
-  border-top: 1px solid rgba(247, 245, 240, 0.14);
+  border-top: 1px solid rgba(250, 245, 238, 0.14);
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 0.75rem;
   font-size: 0.76rem;
-  color: rgba(247, 245, 240, 0.65);
+  color: rgba(250, 245, 238, 0.65);
 }
 
 /* ==========================================================================
@@ -1144,7 +1144,7 @@ a {
     align-items: flex-start;
     padding: 1.25rem 2rem;
     gap: 1rem;
-    box-shadow: 0 12px 24px rgba(22, 48, 41, 0.08);
+    box-shadow: 0 12px 24px rgba(66, 33, 11, 0.08);
   }
 
   .nav-links.open {
@@ -1177,7 +1177,7 @@ a {
 
   .quick-info-item + .quick-info-item {
     border-left: none;
-    border-top: 1px solid rgba(247, 245, 240, 0.14);
+    border-top: 1px solid rgba(250, 245, 238, 0.14);
   }
 }
 
