@@ -27,7 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function startAutoSlide() {
     stopAutoSlide();
-    autoTimer = window.setInterval(() => showSlide(currentSlide + 1), 6000);
+    autoTimer = window.setInterval(() => showSlide(currentSlide + 1), 3000);
   }
 
   function stopAutoSlide() {
