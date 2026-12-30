@@ -2,7 +2,7 @@
 
 document.addEventListener('DOMContentLoaded', () => {
   // ------------------------------------------------------------------
-  // 1. Hero Feature Slider
+  // 1. Hero Feature Slider (K Sandwiches style)
   // ------------------------------------------------------------------
   const slides = Array.from(document.querySelectorAll('.slide'));
   const dots = Array.from(document.querySelectorAll('.slider-dot'));

@@ -7,176 +7,196 @@
   <meta name="description" content="Serving Little Saigon &amp; City Heights since 1986. Á Châu is San Diego’s beloved cash-only Vietnamese deli famous for crispy rice-paper &amp; wonton egg rolls, house-made pâté bánh mì, pâté chaud, and Vietnamese iced coffee." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=2" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=5" />
 </head>
 <body>
-  <div class="page-shell">
+  <div class="site-wrapper" id="top">
 
-    <!-- ================================================================
-         LEFT FIXED BRANDED SIDEBAR (K Sandwiches Split-Screen Template)
-         ================================================================ -->
-    <aside class="sidebar" aria-label="Á Châu Brand & Quick Order">
-      <a href="#top" class="brand-seal" aria-label="Á Châu Home">
-        <!-- Custom Heritage Emblem: Stylized Baguette + Wheat Sheaves -->
-        <svg class="brand-seal-emblem" viewBox="0 0 120 84" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <!-- Left Wheat Stalk -->
-          <path d="M22 66C14 52 14 36 22 22" stroke="#F4C17A" stroke-width="2.2" stroke-linecap="round"/>
-          <ellipse cx="14" cy="48" rx="4.5" ry="2.2" transform="rotate(-35 14 48)" fill="#F4C17A"/>
-          <ellipse cx="14" cy="36" rx="4.5" ry="2.2" transform="rotate(-35 14 36)" fill="#F4C17A"/>
-          <ellipse cx="23" cy="42" rx="4.5" ry="2.2" transform="rotate(35 23 42)" fill="#F4C17A"/>
-          <ellipse cx="23" cy="30" rx="4.5" ry="2.2" transform="rotate(35 23 30)" fill="#F4C17A"/>
-          <!-- Right Wheat Stalk -->
-          <path d="M98 66C106 52 106 36 98 22" stroke="#F4C17A" stroke-width="2.2" stroke-linecap="round"/>
-          <ellipse cx="106" cy="48" rx="4.5" ry="2.2" transform="rotate(35 106 48)" fill="#F4C17A"/>
-          <ellipse cx="106" cy="36" rx="4.5" ry="2.2" transform="rotate(35 106 36)" fill="#F4C17A"/>
-          <ellipse cx="97" cy="42" rx="4.5" ry="2.2" transform="rotate(-35 97 42)" fill="#F4C17A"/>
-          <ellipse cx="97" cy="30" rx="4.5" ry="2.2" transform="rotate(-35 97 30)" fill="#F4C17A"/>
-          <!-- Center Stylized "A" Baguette & Crispy Egg Roll Motif -->
-          <path d="M60 12L40 68H51.5L55 57H65L68.5 68H80L60 12ZM57.8 47.5L60 39.5L62.2 47.5H57.8Z" fill="#FF8C24"/>
-          <path d="M47 45L54 41M66 41L73 45M50 56L56 52M64 52L70 56" stroke="#FAF5EE" stroke-width="2.4" stroke-linecap="round"/>
-        </svg>
-        <span class="brand-seal-title">Á Châu</span>
-        <span class="brand-seal-sub">Egg Rolls &bull; Bánh Mì &bull; Deli</span>
-        <span class="brand-seal-loc">Est. 1986 &bull; Little Saigon, SD</span>
-      </a>
-
-      <div class="sidebar-bottom">
-        <a href="tel:6192814066" class="sidebar-cta">Call (619) 281-4066</a>
-        <span class="sidebar-cash-note">Cash Only &bull; Grab &amp; Go</span>
+    <!-- Top Utility Bar -->
+    <div class="utility-bar" aria-label="Shop Hours and Location">
+      <div class="container utility-bar-inner">
+        <span>Est. 1986 &bull; Little Saigon, San Diego</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span>4644 El Cajon Blvd, Ste 111</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span class="utility-highlight">Cash Only &bull; Open 8 AM Daily</span>
       </div>
-    </aside>
+    </div>
 
-    <!-- ================================================================
-         RIGHT SCROLLABLE CONTENT CANVAS
-         ================================================================ -->
-    <div class="main-canvas" id="top">
+    <!-- Primary Horizontal Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" aria-label="Á Châu Home">
+          <svg class="brand-mark-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#42210B"/>
+            <path d="M20 7L10 31H15.2L17 26H23L24.8 31H30L20 7ZM18.4 21.8L20 17.2L21.6 21.8H18.4Z" fill="#FAF5EE"/>
+            <path d="M13 33.5H27" stroke="#FF5E00" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-wordmark-text">
+            <strong>Á Châu</strong>
+            <small>Egg Rolls &bull; Bánh Mì &bull; Deli</small>
+          </span>
+        </a>
 
-      <!-- Top Navigation -->
-      <header class="top-nav">
-        <a href="#top" class="mobile-brand">Á Châu</a>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
-        <nav aria-label="Primary Navigation">
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
           <ul class="nav-links" id="navLinks">
             <li><a href="#signatures">Specialties</a></li>
             <li><a href="#story">Since 1986</a></li>
-            <li><a href="#reviews">Yelp Reviews</a></li>
-            <li><a href="#menu">Our Menu</a></li>
-            <li><a href="#visit">Visit Us</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#visit">Visit</a></li>
           </ul>
         </nav>
-        <a href="tel:6192814066" class="nav-cta">Call Ahead</a>
-      </header>
 
-      <!-- Hero Feature Slider -->
+        <a href="tel:6192814066" class="header-cta">Call (619) 281-4066</a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-canvas">
+
+      <!-- Editorial Full-Width Hero Carousel -->
       <section class="hero-slider" aria-label="Featured Specialties">
-        <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous slide">&#10094;</button>
-        <button class="slider-arrow next" id="sliderNext" aria-label="Next slide">&#10095;</button>
+        <div class="container hero-container">
+          <div class="slides-viewport">
+            <!-- Slide 1: Famous Egg Rolls -->
+            <article class="slide active" data-slide="0">
+              <div class="slide-grid">
+                <div class="slide-copy">
+                  <span class="slide-kicker">Thousands Fried Fresh Daily</span>
+                  <h1 class="slide-title">Famous Egg Rolls</h1>
+                  <p class="slide-desc">
+                    Hefty, golden, and made two ways: our signature blistered rice-paper wrapper for that unmistakable bubbly crunch, or classic crispy wonton. Order a few at the counter or call ahead for party trays.
+                  </p>
+                  <div class="slide-actions">
+                    <a href="#menu" class="btn-primary" data-filter-link="egg-rolls">View Egg Rolls</a>
+                    <a href="tel:6192814066" class="btn-secondary">Order Party Trays</a>
+                  </div>
+                </div>
+                <div class="slide-visual-wrap">
+                  <a href="#menu" class="slide-visual-link" data-filter-link="egg-rolls" aria-label="View Egg Rolls on Menu">
+                    <img src="images/hero-eggrolls.jpg" alt="Á Châu's crispy wonton and blistered rice-paper Vietnamese egg rolls with nước chấm" class="slide-img" />
+                  </a>
+                </div>
+              </div>
+            </article>
 
-        <div class="slides-viewport">
-          <!-- Slide 1: Famous Egg Rolls -->
-          <article class="slide active" data-slide="0">
-            <div class="slide-copy">
-              <span class="slide-kicker">Thousands Fried Fresh Daily</span>
-              <h1 class="slide-title">Famous Egg Rolls</h1>
-              <p class="slide-desc">
-                Hefty, golden, and made two ways: our signature blistered rice-paper wrapper for that unmistakable bubbly crunch, or classic crispy wonton. Order a few at the counter or call ahead for party trays.
-              </p>
-            </div>
-            <div class="slide-visual-wrap">
-              <a href="#menu" class="slide-visual-link" data-filter-link="egg-rolls" aria-label="View Egg Rolls on Menu">
-                <img src="images/hero-eggrolls.jpg" alt="Á Châu's crispy wonton and blistered rice-paper Vietnamese egg rolls with nước chấm" class="slide-img" />
-              </a>
-            </div>
-          </article>
+            <!-- Slide 2: Classic Banh Mi -->
+            <article class="slide" data-slide="1">
+              <div class="slide-grid">
+                <div class="slide-copy">
+                  <span class="slide-kicker">House-Made Pâté, Ham &amp; Deli Meats</span>
+                  <h2 class="slide-title">Classic Bánh Mì</h2>
+                  <p class="slide-desc">
+                    Crusty, airy Vietnamese baguettes generously packed with our own house-made pâté, Vietnamese ham, cold cuts, smoky charbroiled pork, shredded pork &amp; sausage, pickled carrots &amp; daikon, cucumber, jalapeños, and fresh cilantro.
+                  </p>
+                  <div class="slide-actions">
+                    <a href="#menu" class="btn-primary" data-filter-link="banh-mi">View Bánh Mì</a>
+                    <a href="tel:6192814066" class="btn-secondary">Call Ahead</a>
+                  </div>
+                </div>
+                <div class="slide-visual-wrap">
+                  <a href="#menu" class="slide-visual-link" data-filter-link="banh-mi" aria-label="View Bánh Mì on Menu">
+                    <img src="images/hero-banhmi.jpg" alt="Freshly made Vietnamese Bánh Mì on crusty baguette with house-made pâté, cold cuts, and pickled vegetables" class="slide-img" />
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
 
-          <!-- Slide 2: Classic Banh Mi -->
-          <article class="slide" data-slide="1">
-            <div class="slide-copy">
-              <span class="slide-kicker">House-Made Pâté, Ham &amp; Deli Meats</span>
-              <h2 class="slide-title">Classic Bánh Mì</h2>
-              <p class="slide-desc">
-                Crusty, airy Vietnamese baguettes generously packed with our own house-made pâté, Vietnamese ham, cold cuts, smoky charbroiled pork, shredded pork &amp; sausage, pickled carrots &amp; daikon, cucumber, jalapeños, and fresh cilantro.
-              </p>
+          <div class="slider-controls">
+            <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous slide">&#8592;</button>
+            <div class="slider-dots" role="tablist" aria-label="Hero slides">
+              <button class="slider-dot active" data-goto="0" aria-label="Show Famous Egg Rolls" aria-selected="true"></button>
+              <button class="slider-dot" data-goto="1" aria-label="Show Classic Bánh Mì" aria-selected="false"></button>
             </div>
-            <div class="slide-visual-wrap">
-              <a href="#menu" class="slide-visual-link" data-filter-link="banh-mi" aria-label="View Bánh Mì on Menu">
-                <img src="images/hero-banhmi.jpg" alt="Freshly made Vietnamese Bánh Mì on crusty baguette with house-made pâté, cold cuts, and pickled vegetables" class="slide-img" />
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <div class="slider-dots" role="tablist" aria-label="Hero slides">
-          <button class="slider-dot active" data-goto="0" aria-label="Show Famous Egg Rolls" aria-selected="true"></button>
-          <button class="slider-dot" data-goto="1" aria-label="Show Classic Bánh Mì" aria-selected="false"></button>
+            <button class="slider-arrow next" id="sliderNext" aria-label="Next slide">&#8594;</button>
+          </div>
         </div>
       </section>
 
       <!-- Essential Quick-Info Strip -->
       <div class="quick-info-strip" aria-label="Essential Shop Information">
-        <div class="quick-info-item">
-          <span class="quick-info-accent">Est. 1986</span>
-          <span>Little Saigon &bull; City Heights</span>
-        </div>
-        <div class="quick-info-item">
-          <span class="quick-info-accent">Cash Only</span>
-          <span>4644 El Cajon Blvd, Ste 111</span>
-        </div>
-        <div class="quick-info-item">
-          <span class="quick-info-accent">Open 8 AM Daily</span>
-          <span>&#9733; 4.4 on Yelp</span>
+        <div class="container quick-info-grid">
+          <div class="quick-info-item">
+            <span class="quick-info-accent">Est. 1986</span>
+            <span>Little Saigon &bull; City Heights</span>
+          </div>
+          <div class="quick-info-item">
+            <span class="quick-info-accent">Cash Only</span>
+            <span>Grab &amp; Go Counter Service</span>
+          </div>
+          <div class="quick-info-item">
+            <span class="quick-info-accent">&#9733; 4.4 on Yelp</span>
+            <span>Mon–Thu till 4 PM &bull; Fri–Sun till 5 PM</span>
+          </div>
         </div>
       </div>
 
-      <!-- Featured 2x2 Photo Grid (K Sandwiches Signature Layout) -->
+      <!-- Featured Specialty Cards (4-column horizontal showcase) -->
       <section class="feature-section" id="signatures" aria-label="Explore Á Châu">
-        <div class="feature-grid">
-
-          <a href="#menu" class="feature-tile" data-filter-link="egg-rolls">
-            <h2 class="feature-tile-heading">Famous Egg Rolls</h2>
-            <div class="feature-tile-media">
-              <img src="images/eggrolls.JPG" alt="Tray of crispy golden wonton and blistered rice-paper egg rolls" loading="lazy" />
-              <div class="feature-tile-caption">
-                <span>Rice Paper &amp; Wonton &bull; Single or Party Trays</span>
-                <span class="feature-tile-arrow">&rarr;</span>
-              </div>
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">House Specialties</span>
+              <h2 class="section-title">What We’re Known For</h2>
             </div>
-          </a>
+          </div>
 
-          <a href="#menu" class="feature-tile" data-filter-link="banh-mi">
-            <h2 class="feature-tile-heading">Classic Bánh Mì</h2>
-            <div class="feature-tile-media">
-              <img src="images/banhmi.JPG" alt="Crusty Vietnamese baguettes and packed bánh mì sandwiches" loading="lazy" />
-              <div class="feature-tile-caption">
-                <span>House-Made Pâté, Thịt Nguội, Bì Chả &amp; BBQ Pork</span>
-                <span class="feature-tile-arrow">&rarr;</span>
+          <div class="feature-grid">
+
+            <a href="#menu" class="feature-tile" data-filter-link="egg-rolls">
+              <div class="feature-tile-media">
+                <img src="images/eggrolls.JPG" alt="Tray of crispy golden wonton and blistered rice-paper egg rolls" loading="lazy" />
               </div>
-            </div>
-          </a>
-
-          <a href="#menu" class="feature-tile" data-filter-link="plates">
-            <h2 class="feature-tile-heading">Deli, Pastries &amp; Coffee</h2>
-            <div class="feature-tile-media">
-              <img src="images/deli_coffee.JPG" alt="Vietnamese iced coffee, fresh spring rolls, and vermicelli bowl" loading="lazy" />
-              <div class="feature-tile-caption">
-                <span>Pâté Chaud, Spring Rolls, Bún, Chè &amp; Iced Coffee</span>
-                <span class="feature-tile-arrow">&rarr;</span>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">Yelp #1 Pick</span>
+                <h3 class="feature-tile-heading">Famous Egg Rolls</h3>
+                <p class="feature-tile-caption">Rice paper &amp; wonton — single or party trays</p>
+                <span class="feature-tile-link">Explore Egg Rolls &rarr;</span>
               </div>
-            </div>
-          </a>
+            </a>
 
-          <a href="#story" class="feature-tile">
-            <h2 class="feature-tile-heading">Our Story &bull; 1986</h2>
-            <div class="feature-tile-media">
-              <img src="images/proprietors.JPG" alt="Warm neighborhood Vietnamese deli takeout counter in San Diego" loading="lazy" />
-              <div class="feature-tile-caption">
-                <span>Family-Owned in Little Saigon for Decades</span>
-                <span class="feature-tile-arrow">&rarr;</span>
+            <a href="#menu" class="feature-tile" data-filter-link="banh-mi">
+              <div class="feature-tile-media">
+                <img src="images/banhmi.JPG" alt="Crusty Vietnamese baguettes and packed bánh mì sandwiches" loading="lazy" />
               </div>
-            </div>
-          </a>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">House-Made</span>
+                <h3 class="feature-tile-heading">Classic Bánh Mì</h3>
+                <p class="feature-tile-caption">Pâté, Thịt Nguội, Bì Chả &amp; BBQ Pork</p>
+                <span class="feature-tile-link">Explore Bánh Mì &rarr;</span>
+              </div>
+            </a>
 
+            <a href="#menu" class="feature-tile" data-filter-link="plates">
+              <div class="feature-tile-media">
+                <img src="images/deli_coffee.JPG" alt="Vietnamese iced coffee, fresh spring rolls, and vermicelli bowl" loading="lazy" />
+              </div>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">Daily Counter</span>
+                <h3 class="feature-tile-heading">Deli &amp; Coffee</h3>
+                <p class="feature-tile-caption">Pâté chaud, spring rolls, bún, chè &amp; iced coffee</p>
+                <span class="feature-tile-link">Explore Deli &rarr;</span>
+              </div>
+            </a>
+
+            <a href="#story" class="feature-tile">
+              <div class="feature-tile-media">
+                <img src="images/proprietors.JPG" alt="Warm neighborhood Vietnamese deli takeout counter in San Diego" loading="lazy" />
+              </div>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">Est. 1986</span>
+                <h3 class="feature-tile-heading">Our Story</h3>
+                <p class="feature-tile-caption">Family-owned in Little Saigon for decades</p>
+                <span class="feature-tile-link">Read Our Story &rarr;</span>
+              </div>
+            </a>
+
+          </div>
         </div>
       </section>
 
@@ -184,6 +204,7 @@
            OUR STORY / HERITAGE SECTION (Est. 1986, Little Saigon)
            ================================================================ -->
       <section class="story-section" id="story" aria-labelledby="story-heading">
+        <div class="container">
         <div class="section-header">
           <div>
             <span class="section-kicker">Little Saigon Institution &bull; Suite 111</span>
@@ -220,12 +241,14 @@
             </div>
           </div>
         </div>
+        </div>
       </section>
 
       <!-- ================================================================
            YELP REVIEWS & LOCAL LOVE HIGHLIGHT SECTION
            ================================================================ -->
       <section class="reviews-section" id="reviews" aria-labelledby="reviews-heading">
+        <div class="container">
         <div class="section-header">
           <div>
             <span class="section-kicker">Word on El Cajon Blvd</span>
@@ -314,12 +337,14 @@
           </p>
           <a href="https://www.yelp.com/biz/a-chau-san-diego" target="_blank" rel="noopener noreferrer" class="regulars-tip-link">Read More on Yelp</a>
         </div>
+        </div>
       </section>
 
       <!-- ================================================================
            LIVE HTML MENU SECTION
            ================================================================ -->
       <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+        <div class="container">
         <div class="section-header">
           <div>
             <span class="section-kicker">Fresh Daily &bull; Counter Service</span>
@@ -474,18 +499,29 @@
 
         <div class="menu-footer-note">
           <p><strong>Cash Only:</strong> Menu board prices and daily counter availability may vary. Call <strong>(619) 281-4066</strong> for today’s pricing or large party tray orders.</p>
-          <a href="tel:6192814066" class="nav-cta" style="display:inline-flex;">Call (619) 281-4066</a>
+          <a href="tel:6192814066" class="btn-secondary">Call (619) 281-4066</a>
+        </div>
         </div>
       </section>
 
-      <!-- ================================================================
-           SOLID BURNT ORANGE FOOTER (K Sandwiches Signature Footer)
-           ================================================================ -->
-      <footer class="site-footer" id="visit">
+    </main>
+
+    <!-- ================================================================
+         DEEP FOREST JADE FOOTER
+         ================================================================ -->
+    <footer class="site-footer" id="visit">
+      <div class="container">
         <div class="footer-grid">
-          <div class="footer-crest" aria-label="Á Châu Crest">
-            <span class="footer-crest-title">Á Châu</span>
-            <span class="footer-crest-sub">Est. 1986<br/>Egg Rolls &bull; Bánh Mì<br/>Little Saigon, SD</span>
+          <div class="footer-brand">
+            <span class="footer-brand-title">Á Châu</span>
+            <p class="footer-brand-desc">
+              Serving San Diego’s Little Saigon since 1986 with crispy rice-paper &amp; wonton egg rolls, house-made pâté bánh mì, and Vietnamese iced coffee.
+            </p>
+            <div class="footer-socials" aria-label="Links">
+              <a href="https://www.yelp.com/biz/a-chau-san-diego" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="Á Châu on Yelp" aria-label="Yelp">Yelp</a>
+              <a href="https://maps.google.com/?q=4644+El+Cajon+Blvd+Suite+111,+San+Diego,+CA+92115" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="Google Maps" aria-label="Google Maps">Maps</a>
+              <a href="tel:6192814066" class="social-icon-link" title="Call Á Châu" aria-label="Call Á Châu">Call</a>
+            </div>
           </div>
 
           <div class="footer-info">
@@ -520,21 +556,15 @@
               <a href="https://maps.google.com/?q=4644+El+Cajon+Blvd+Suite+111,+San+Diego,+CA+92115" target="_blank" rel="noopener noreferrer" class="footer-btn">Get Directions &rarr;</a>
             </div>
           </div>
-
-          <div class="footer-socials" aria-label="Links">
-            <a href="https://www.yelp.com/biz/a-chau-san-diego" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="Á Châu on Yelp" aria-label="Yelp">Y</a>
-            <a href="https://maps.google.com/?q=4644+El+Cajon+Blvd+Suite+111,+San+Diego,+CA+92115" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="Google Maps" aria-label="Google Maps">G</a>
-            <a href="tel:6192814066" class="social-icon-link" title="Call Á Châu" aria-label="Call Á Châu">&#9742;</a>
-          </div>
         </div>
 
         <div class="footer-bottom">
           <span>&copy; 2026 Á Châu, Est. 1986 in Little Saigon, San Diego. Family-Owned Vietnamese Deli.</span>
           <span>4644 El Cajon Blvd, Ste 111 &bull; Cash Only</span>
         </div>
-      </footer>
+      </div>
+    </footer>
 
-    </div>
   </div>
 
   <script src="script.js"></script>
