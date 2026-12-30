@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Chau | Famous Egg Rolls &amp; Bánh Mì in San Diego (Est. 1986)</title>
+  <meta name="description" content="Serving Little Saigon &amp; City Heights since 1986. A Chau is San Diego’s beloved cash-only Vietnamese deli famous for crispy rice-paper &amp; wonton egg rolls, house-made pâté bánh mì, pâté chaud, and Vietnamese iced coffee." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <div class="site-wrapper" id="top">
+
+    <!-- Top Utility Bar -->
+    <div class="utility-bar" aria-label="Shop Hours and Location">
+      <div class="container utility-bar-inner">
+        <span>Est. 1986 &bull; Little Saigon, San Diego</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span>4644 El Cajon Blvd, Ste 111</span>
+        <span class="utility-sep" aria-hidden="true">|</span>
+        <span class="utility-highlight">Cash Only &bull; Open 8 AM Daily</span>
+      </div>
+    </div>
+
+    <!-- Primary Horizontal Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark" aria-label="A Chau Home">
+          <svg class="brand-mark-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <rect width="40" height="40" rx="8" fill="#163029"/>
+            <path d="M20 7L10 31H15.2L17 26H23L24.8 31H30L20 7ZM18.4 21.8L20 17.2L21.6 21.8H18.4Z" fill="#F7F5F0"/>
+            <path d="M13 33.5H27" stroke="#C4923B" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <span class="brand-wordmark-text">
+            <strong>A Chau</strong>
+            <small>Egg Rolls &bull; Bánh Mì &bull; Deli</small>
+          </span>
+        </a>
+
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">&#9776;</button>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#signatures">Specialties</a></li>
+            <li><a href="#story">Since 1986</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#visit">Visit</a></li>
+          </ul>
+        </nav>
+
+        <a href="tel:6192814066" class="header-cta">Call (619) 281-4066</a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-canvas">
+
+      <!-- Editorial Full-Width Hero Carousel -->
+      <section class="hero-slider" aria-label="Featured Specialties">
+        <div class="container hero-container">
+          <div class="slides-viewport">
+            <!-- Slide 1: Famous Egg Rolls -->
+            <article class="slide active" data-slide="0">
+              <div class="slide-grid">
+                <div class="slide-copy">
+                  <span class="slide-kicker">Thousands Fried Fresh Daily</span>
+                  <h1 class="slide-title">Famous Egg Rolls</h1>
+                  <p class="slide-desc">
+                    Hefty, golden, and made two ways: our signature blistered rice-paper wrapper for that unmistakable bubbly crunch, or classic crispy wonton. Order a few at the counter or call ahead for party trays.
+                  </p>
+                  <div class="slide-actions">
+                    <a href="#menu" class="btn-primary" data-filter-link="egg-rolls">View Egg Rolls</a>
+                    <a href="tel:6192814066" class="btn-secondary">Order Party Trays</a>
+                  </div>
+                </div>
+                <div class="slide-visual-wrap">
+                  <a href="#menu" class="slide-visual-link" data-filter-link="egg-rolls" aria-label="View Egg Rolls on Menu">
+                    <img src="../images/hero-eggrolls.jpg" alt="A Chau's crispy wonton and blistered rice-paper Vietnamese egg rolls with nước chấm" class="slide-img" />
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Slide 2: Classic Banh Mi -->
+            <article class="slide" data-slide="1">
+              <div class="slide-grid">
+                <div class="slide-copy">
+                  <span class="slide-kicker">House-Made Pâté, Ham &amp; Deli Meats</span>
+                  <h2 class="slide-title">Classic Bánh Mì</h2>
+                  <p class="slide-desc">
+                    Crusty, airy Vietnamese baguettes generously packed with our own house-made pâté, Vietnamese ham, cold cuts, smoky charbroiled pork, shredded pork &amp; sausage, pickled carrots &amp; daikon, cucumber, jalapeños, and fresh cilantro.
+                  </p>
+                  <div class="slide-actions">
+                    <a href="#menu" class="btn-primary" data-filter-link="banh-mi">View Bánh Mì</a>
+                    <a href="tel:6192814066" class="btn-secondary">Call Ahead</a>
+                  </div>
+                </div>
+                <div class="slide-visual-wrap">
+                  <a href="#menu" class="slide-visual-link" data-filter-link="banh-mi" aria-label="View Bánh Mì on Menu">
+                    <img src="../images/hero-banhmi.jpg" alt="Freshly made Vietnamese Bánh Mì on crusty baguette with house-made pâté, cold cuts, and pickled vegetables" class="slide-img" />
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous slide">&#8592;</button>
+            <div class="slider-dots" role="tablist" aria-label="Hero slides">
+              <button class="slider-dot active" data-goto="0" aria-label="Show Famous Egg Rolls" aria-selected="true"></button>
+              <button class="slider-dot" data-goto="1" aria-label="Show Classic Bánh Mì" aria-selected="false"></button>
+            </div>
+            <button class="slider-arrow next" id="sliderNext" aria-label="Next slide">&#8594;</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Essential Quick-Info Strip -->
+      <div class="quick-info-strip" aria-label="Essential Shop Information">
+        <div class="container quick-info-grid">
+          <div class="quick-info-item">
+            <span class="quick-info-accent">Est. 1986</span>
+            <span>Little Saigon &bull; City Heights</span>
+          </div>
+          <div class="quick-info-item">
+            <span class="quick-info-accent">Cash Only</span>
+            <span>Grab &amp; Go Counter Service</span>
+          </div>
+          <div class="quick-info-item">
+            <span class="quick-info-accent">&#9733; 4.4 on Yelp</span>
+            <span>Mon–Thu till 4 PM &bull; Fri–Sun till 5 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Featured Specialty Cards (4-column horizontal showcase) -->
+      <section class="feature-section" id="signatures" aria-label="Explore A Chau">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <span class="section-kicker">House Specialties</span>
+              <h2 class="section-title">What We’re Known For</h2>
+            </div>
+          </div>
+
+          <div class="feature-grid">
+
+            <a href="#menu" class="feature-tile" data-filter-link="egg-rolls">
+              <div class="feature-tile-media">
+                <img src="../images/eggrolls.JPG" alt="Tray of crispy golden wonton and blistered rice-paper egg rolls" loading="lazy" />
+              </div>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">Yelp #1 Pick</span>
+                <h3 class="feature-tile-heading">Famous Egg Rolls</h3>
+                <p class="feature-tile-caption">Rice paper &amp; wonton — single or party trays</p>
+                <span class="feature-tile-link">Explore Egg Rolls &rarr;</span>
+              </div>
+            </a>
+
+            <a href="#menu" class="feature-tile" data-filter-link="banh-mi">
+              <div class="feature-tile-media">
+                <img src="../images/banhmi.JPG" alt="Crusty Vietnamese baguettes and packed bánh mì sandwiches" loading="lazy" />
+              </div>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">House-Made</span>
+                <h3 class="feature-tile-heading">Classic Bánh Mì</h3>
+                <p class="feature-tile-caption">Pâté, Thịt Nguội, Bì Chả &amp; BBQ Pork</p>
+                <span class="feature-tile-link">Explore Bánh Mì &rarr;</span>
+              </div>
+            </a>
+
+            <a href="#menu" class="feature-tile" data-filter-link="plates">
+              <div class="feature-tile-media">
+                <img src="../images/deli_coffee.JPG" alt="Vietnamese iced coffee, fresh spring rolls, and vermicelli bowl" loading="lazy" />
+              </div>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">Daily Counter</span>
+                <h3 class="feature-tile-heading">Deli &amp; Coffee</h3>
+                <p class="feature-tile-caption">Pâté chaud, spring rolls, bún, chè &amp; iced coffee</p>
+                <span class="feature-tile-link">Explore Deli &rarr;</span>
+              </div>
+            </a>
+
+            <a href="#story" class="feature-tile">
+              <div class="feature-tile-media">
+                <img src="../images/proprietors.JPG" alt="Warm neighborhood Vietnamese deli takeout counter in San Diego" loading="lazy" />
+              </div>
+              <div class="feature-tile-body">
+                <span class="feature-tile-tag">Est. 1986</span>
+                <h3 class="feature-tile-heading">Our Story</h3>
+                <p class="feature-tile-caption">Family-owned in Little Saigon for decades</p>
+                <span class="feature-tile-link">Read Our Story &rarr;</span>
+              </div>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           OUR STORY / HERITAGE SECTION (Est. 1986, Little Saigon)
+           ================================================================ -->
+      <section class="story-section" id="story" aria-labelledby="story-heading">
+        <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Little Saigon Institution &bull; Suite 111</span>
+            <h2 class="section-title" id="story-heading">Family-Owned Since 1986</h2>
+          </div>
+        </div>
+
+        <div class="story-layout">
+          <div class="story-body">
+            <p>
+              Tucked inside the plaza at <strong>4644 El Cajon Blvd, Suite 111</strong> in San Diego’s Little Saigon (City Heights), A Chau has been a beloved family-run neighborhood staple for nearly four decades.
+            </p>
+            <p>
+              We keep things simple and authentic: an all-business, grab-and-go Vietnamese deli counter where we make our own <strong>pâté, Vietnamese ham, and deli meats</strong> in-house and fry <strong>thousands of crispy egg rolls every day</strong>. Whether you’re stopping in at 8 AM for a fresh bánh mì and Vietnamese iced coffee or picking up a party tray of blistered rice-paper egg rolls for family dinner, everything is made for flavor, speed, and honest neighborhood value.
+            </p>
+          </div>
+
+          <div class="story-stats" aria-label="A Chau at a glance">
+            <div class="story-stat-card">
+              <span class="story-stat-num">1986</span>
+              <span class="story-stat-label">Serving City Heights &amp; Little Saigon</span>
+            </div>
+            <div class="story-stat-card">
+              <span class="story-stat-num">1,000s</span>
+              <span class="story-stat-label">Crispy Egg Rolls Made Fresh Daily</span>
+            </div>
+            <div class="story-stat-card">
+              <span class="story-stat-num">In-House</span>
+              <span class="story-stat-label">House-Made Pâté, Ham &amp; Deli Meats</span>
+            </div>
+            <div class="story-stat-card">
+              <span class="story-stat-num">Cash Only</span>
+              <span class="story-stat-label">Fast Counter Takeout &bull; Open 8 AM</span>
+            </div>
+          </div>
+        </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           YELP REVIEWS & LOCAL LOVE HIGHLIGHT SECTION
+           ================================================================ -->
+      <section class="reviews-section" id="reviews" aria-labelledby="reviews-heading">
+        <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Word on El Cajon Blvd</span>
+            <h2 class="section-title" id="reviews-heading">What San Diego Says</h2>
+          </div>
+          <a href="https://www.yelp.com/biz/a-chau-san-diego" target="_blank" rel="noopener noreferrer" class="yelp-score-badge">
+            <span class="yelp-stars" aria-label="4.4 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9734;</span>
+            <span class="yelp-score-text">4.4 on Yelp &rarr;</span>
+          </a>
+        </div>
+
+        <!-- Most-Mentioned Highlights from Yelp Reviews -->
+        <div class="review-tags" aria-label="Top review mentions">
+          <span class="review-tag highlight">Blistered Rice-Paper Egg Rolls</span>
+          <span class="review-tag highlight">House-Made Pâté Bánh Mì</span>
+          <span class="review-tag">Party Trays</span>
+          <span class="review-tag">Pâté Chaud &amp; Spring Rolls</span>
+          <span class="review-tag">Vietnamese Iced Coffee</span>
+          <span class="review-tag">Unbeatable Value</span>
+          <span class="review-tag">Cash Only</span>
+        </div>
+
+        <!-- Curated Review Highlights -->
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-card-top">
+              <span class="review-category">Signature Egg Rolls</span>
+              <span class="review-card-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;Widely considered the <strong>best egg rolls in San Diego</strong>. Hefty, savory, and famous for their <strong>blistered, bubbly rice-paper wrapper</strong> (plus traditional wonton). Locals buy them by the tray for every party and family get-together, and they never disappoint.&rdquo;
+            </p>
+            <div class="review-meta">
+              <span>Egg Roll Regulars</span>
+              <span>Yelp Highlight</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <span class="review-category">House-Made Bánh Mì</span>
+              <span class="review-card-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;They make their own <strong>pâté, ham, and deli meats</strong> in-house. From the classic <strong>Bánh Mì Thịt Nguội</strong> and <strong>Pâté Chả</strong> to <strong>Bì Chả</strong> with scallion oil and smoky <strong>Charbroiled Pork</strong>, the crusty bread is generously packed with crisp pickled veggies.&rdquo;
+            </p>
+            <div class="review-meta">
+              <span>Bánh Mì Fans</span>
+              <span>Yelp Highlight</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <span class="review-category">Beyond Sandwiches</span>
+              <span class="review-card-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;Don’t sleep on the rest of the deli counter: flaky <strong>Pâté Chaud</strong>, <strong>Stuffed Chicken Wings</strong>, <strong>Fresh Spring Rolls</strong> (they sell out fast!), hearty vermicelli bowls, sweet <strong>Chè</strong> desserts, and strong <strong>Vietnamese iced coffee</strong>.&rdquo;
+            </p>
+            <div class="review-meta">
+              <span>City Heights Locals</span>
+              <span>Yelp Highlight</span>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-card-top">
+              <span class="review-category">No-Frills Value &amp; Speed</span>
+              <span class="review-card-stars" aria-label="5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            </div>
+            <p class="review-quote">
+              &ldquo;A true Little Saigon institution. Friendly family service, fast order-and-go counter, and <strong>authentic food at neighborhood-friendly prices</strong>. Most meals come out well under $10 to $20 even when you load up on extra egg rolls for later.&rdquo;
+            </p>
+            <div class="review-meta">
+              <span>Takeout Regulars</span>
+              <span>Yelp Highlight</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Regulars' Pro-Tip Bar -->
+        <div class="regulars-tip">
+          <p class="regulars-tip-text">
+            <strong>Regulars’ Tips:</strong> Bring <em>cash</em> (strictly cash only), arrive early before fresh spring rolls &amp; egg rolls sell out, and if the shared plaza lot is tight at lunchtime, check nearby side streets for easy parking.
+          </p>
+          <a href="https://www.yelp.com/biz/a-chau-san-diego" target="_blank" rel="noopener noreferrer" class="regulars-tip-link">Read More on Yelp</a>
+        </div>
+        </div>
+      </section>
+
+      <!-- ================================================================
+           LIVE HTML MENU SECTION
+           ================================================================ -->
+      <section class="menu-section" id="menu" aria-labelledby="menu-heading">
+        <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Fresh Daily &bull; Counter Service</span>
+            <h2 class="section-title" id="menu-heading">Our Menu</h2>
+          </div>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" data-filter="all" role="tab" aria-selected="true">All Items</button>
+          <button class="menu-tab" data-filter="egg-rolls" role="tab" aria-selected="false">Egg Rolls</button>
+          <button class="menu-tab" data-filter="banh-mi" role="tab" aria-selected="false">Bánh Mì</button>
+          <button class="menu-tab" data-filter="plates" role="tab" aria-selected="false">Deli, Pastries &amp; Plates</button>
+          <button class="menu-tab" data-filter="drinks" role="tab" aria-selected="false">Coffee, Chè &amp; Trays</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+          <!-- EGG ROLLS -->
+          <div class="menu-item" data-category="egg-rolls">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Crispy Rice Paper Egg Roll</h3>
+              <span class="menu-badge">Yelp #1 Pick</span>
+            </div>
+            <span class="menu-item-vn">Chả Giò Bánh Tráng</span>
+            <p class="menu-item-desc">Our famous large, blistered rice-paper egg roll with that signature wrinkled, shatteringly crisp crunch and savory seasoned filling.</p>
+          </div>
+
+          <div class="menu-item" data-category="egg-rolls">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Traditional Wonton Egg Roll</h3>
+              <span class="menu-badge">Signature</span>
+            </div>
+            <span class="menu-item-vn">Chả Giò Vỏ Hoành Thánh</span>
+            <p class="menu-item-desc">Hefty, golden-brown classic egg roll wrapped in a crisp wonton skin, savory, well-seasoned, and fried fresh in batches all day.</p>
+          </div>
+
+          <!-- BANH MI -->
+          <div class="menu-item" data-category="banh-mi">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Special Cold Cut &amp; Pâté Bánh Mì</h3>
+              <span class="menu-badge">Yelp Favorite</span>
+            </div>
+            <span class="menu-item-vn">Bánh Mì Thịt Nguội / Đặc Biệt</span>
+            <p class="menu-item-desc">Our house-made pâté, Vietnamese ham, and cold cuts with creamy mayo, pickled carrots &amp; daikon, crisp cucumber, fresh cilantro, and jalapeños on a crusty baguette.</p>
+          </div>
+
+          <div class="menu-item" data-category="banh-mi">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Pâté &amp; Vietnamese Ham Bánh Mì</h3>
+              <span class="menu-badge subtle">House-Made</span>
+            </div>
+            <span class="menu-item-vn">Bánh Mì Patê Chả</span>
+            <p class="menu-item-desc">A longtime local favorite highlighting A Chau’s rich house-made pâté and savory Vietnamese pork roll (chả lụa) with crisp pickled vegetables.</p>
+          </div>
+
+          <div class="menu-item" data-category="banh-mi">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Charbroiled / BBQ Pork Bánh Mì</h3>
+              <span class="menu-badge">Signature</span>
+            </div>
+            <span class="menu-item-vn">Bánh Mì Thịt Nướng</span>
+            <p class="menu-item-desc">Tender, smoky marinated charbroiled pork piled high with crisp pickled veggies, cucumber, cilantro, and jalapeño (traditional style, ask for mayo if desired).</p>
+          </div>
+
+          <div class="menu-item" data-category="banh-mi">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Shredded Pork &amp; Sausage Bánh Mì</h3>
+              <span class="menu-badge subtle">Local Pick</span>
+            </div>
+            <span class="menu-item-vn">Bánh Mì Bì Chả</span>
+            <p class="menu-item-desc">Savory shredded pork skin, sliced Vietnamese pork sausage, fragrant scallion oil, pickled veggies, and fresh herbs on toasted bread.</p>
+          </div>
+
+          <div class="menu-item" data-category="banh-mi">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Vietnamese Meatball Bánh Mì</h3>
+            </div>
+            <span class="menu-item-vn">Bánh Mì Xíu Mại</span>
+            <p class="menu-item-desc">Juicy seasoned pork meatballs simmered in savory tomato sauce, tucked into a warm, flaky baguette with fresh herbs and pickled daikon.</p>
+          </div>
+
+          <div class="menu-item" data-category="banh-mi">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Grilled Chicken Bánh Mì</h3>
+            </div>
+            <span class="menu-item-vn">Bánh Mì Gà Nướng</span>
+            <p class="menu-item-desc">Savory lemongrass-marinated grilled chicken layered with crisp cucumber, pickled carrots &amp; daikon, cilantro, and jalapeños.</p>
+          </div>
+
+          <!-- DELI, PASTRIES & PLATES -->
+          <div class="menu-item" data-category="plates">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Pâté Chaud Savory Pastry</h3>
+              <span class="menu-badge subtle">Deli Classic</span>
+            </div>
+            <span class="menu-item-vn">Bánh Patê Sô</span>
+            <p class="menu-item-desc">Flaky, golden-baked French-Vietnamese puff pastry filled with savory seasoned ground pork and house pâté.</p>
+          </div>
+
+          <div class="menu-item" data-category="plates">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Fresh Spring Rolls</h3>
+              <span class="menu-badge">Sells Out Fast</span>
+            </div>
+            <span class="menu-item-vn">Gỏi Cuốn</span>
+            <p class="menu-item-desc">Delicate rice paper wrapped fresh around shrimp, pork, vermicelli noodles, lettuce, and mint, served with rich peanut dipping sauce.</p>
+          </div>
+
+          <div class="menu-item" data-category="plates">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Stuffed Chicken Wings &amp; Beef Balls on a Stick</h3>
+            </div>
+            <span class="menu-item-vn">Cánh Gà Nhồi Thịt &amp; Bò Viên Chiên</span>
+            <p class="menu-item-desc">Savory stuffed chicken wings, glazed meatball skewers, and crispy beef balls on a stick, ready grab-and-go at the counter.</p>
+          </div>
+
+          <div class="menu-item" data-category="plates">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Vermicelli Bowls &amp; Rice Plates</h3>
+              <span class="menu-badge subtle">Popular</span>
+            </div>
+            <span class="menu-item-vn">Bún Thịt Nướng Chả Giò &amp; Cơm Tấm</span>
+            <p class="menu-item-desc">Chilled rice vermicelli bowls topped with grilled pork, crispy egg rolls, fresh herbs &amp; nước chấm, plus hearty Vietnamese rice plates and steamed deli items.</p>
+          </div>
+
+          <!-- COFFEE, CHE & PARTY TRAYS -->
+          <div class="menu-item" data-category="drinks">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Vietnamese Iced Coffee</h3>
+              <span class="menu-badge">Regulars’ Pick</span>
+            </div>
+            <span class="menu-item-vn">Cà Phê Sữa Đá</span>
+            <p class="menu-item-desc">Bold, dark-roast Vietnamese drip coffee swirled with sweet condensed milk over ice.</p>
+          </div>
+
+          <div class="menu-item" data-category="drinks">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Vietnamese Sweet Desserts &amp; Snacks</h3>
+            </div>
+            <span class="menu-item-vn">Chè &amp; Grab-and-Go Treats</span>
+            <p class="menu-item-desc">Traditional chilled Vietnamese chè desserts, sweet treats, and cold counter drinks available daily.</p>
+          </div>
+
+          <div class="menu-item" data-category="drinks egg-rolls">
+            <div class="menu-item-header">
+              <h3 class="menu-item-name">Egg Roll Party Trays &amp; Catering</h3>
+              <span class="menu-badge">Call Ahead</span>
+            </div>
+            <span class="menu-item-vn">Đặt Tiệc &bull; 25 / 50 / 100+ Pieces</span>
+            <p class="menu-item-desc">Hosting a family gathering, office lunch, or celebration? Call <a href="tel:6192814066" style="text-decoration:underline;">(619) 281-4066</a> ahead and we’ll fry your crispy rice-paper or wonton egg rolls hot and ready for pickup.</p>
+          </div>
+        </div>
+
+        <div class="menu-footer-note">
+          <p><strong>Cash Only:</strong> Menu board prices and daily counter availability may vary. Call <strong>(619) 281-4066</strong> for today’s pricing or large party tray orders.</p>
+          <a href="tel:6192814066" class="btn-secondary">Call (619) 281-4066</a>
+        </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ================================================================
+         DEEP FOREST JADE FOOTER
+         ================================================================ -->
+    <footer class="site-footer" id="visit">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="footer-brand-title">A Chau</span>
+            <p class="footer-brand-desc">
+              Serving San Diego’s Little Saigon since 1986 with crispy rice-paper &amp; wonton egg rolls, house-made pâté bánh mì, and Vietnamese iced coffee.
+            </p>
+            <div class="footer-socials" aria-label="Links">
+              <a href="https://www.yelp.com/biz/a-chau-san-diego" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="A Chau on Yelp" aria-label="Yelp">Yelp</a>
+              <a href="https://maps.google.com/?q=4644+El+Cajon+Blvd+Suite+111,+San+Diego,+CA+92115" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="Google Maps" aria-label="Google Maps">Maps</a>
+              <a href="tel:6192814066" class="social-icon-link" title="Call A Chau" aria-label="Call A Chau">Call</a>
+            </div>
+          </div>
+
+          <div class="footer-info">
+            <h3 class="footer-heading">Hours &amp; Location</h3>
+            <p>
+              <strong>Hours</strong>
+              Mon to Thu: 8:00 AM to 4:00 PM<br/>
+              Fri, Sat &amp; Sun: 8:00 AM to 5:00 PM
+            </p>
+            <p>
+              <strong>Address</strong>
+              4644 El Cajon Blvd, Suite 111<br/>
+              San Diego, CA 92115
+            </p>
+            <p>
+              <strong>Phone</strong>
+              <a href="tel:6192814066">(619) 281-4066</a>
+            </p>
+          </div>
+
+          <div class="footer-info">
+            <h3 class="footer-heading">Before You Visit</h3>
+            <p>
+              <strong>Payment</strong>
+              Cash Only &bull; Grab-and-Go Counter
+            </p>
+            <p>
+              <strong>Parking Tip</strong>
+              Shared plaza lot can fill up at lunch, so street parking on nearby side streets is often easiest.
+            </p>
+            <div class="footer-cta-stack">
+              <a href="https://maps.google.com/?q=4644+El+Cajon+Blvd+Suite+111,+San+Diego,+CA+92115" target="_blank" rel="noopener noreferrer" class="footer-btn">Get Directions &rarr;</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>&copy; 2026 A Chau, Est. 1986 in Little Saigon, San Diego. Family-Owned Vietnamese Deli.</span>
+          <span>4644 El Cajon Blvd, Ste 111 &bull; Cash Only</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
