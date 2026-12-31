@@ -857,6 +857,45 @@ a {
   background: var(--bg-paper);
 }
 
+.menu-board-card {
+  max-width: 920px;
+  margin: 0 auto 3rem;
+  background: var(--bg-white);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 14px 36px rgba(66, 33, 11, 0.08);
+}
+
+.menu-board-card a {
+  display: block;
+}
+
+.menu-board-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.menu-board-card a:hover .menu-board-img {
+  transform: scale(1.01);
+}
+
+.menu-board-caption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  padding: 0.85rem 1.25rem;
+  background: var(--bg-linen);
+  border-top: 1px solid var(--border-subtle);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-muted);
+}
+
 .menu-tabs {
   display: flex;
   flex-wrap: wrap;
